@@ -4,6 +4,8 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/header";
 import Sidebar from "@/components/sidebar";
+import AnimatedBackground from "@/components/animated-background";
+
 
 const inter = Inter({
   variable: "--font-inter",
@@ -31,6 +33,7 @@ export default function RootLayout({
             enableSystem
             disableTransitionOnChange
           >
+            <AnimatedBackground />
            <Header></Header> 
             <Sidebar></Sidebar>
 
