@@ -5,8 +5,7 @@ import Nav from "./nav"
 export default function Header() {
     return (
         <header className="fixed flex bg-background/0 z-50 w-full top-0 left-0 right-0">
-            <div className="flex justify-between w-full px-4 py-2 items-center">
-                <ModeToggle></ModeToggle>
+            <div className="flex justify-end w-full px-4 py-2 items-center">
                 <Nav></Nav>
                 <MobileNav></MobileNav>
 

@@ -3,6 +3,7 @@ import { ThemeProvider } from "@/components/theme-provider";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/header";
+import Sidebar from "@/components/sidebar";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -31,6 +32,8 @@ export default function RootLayout({
             disableTransitionOnChange
           >
            <Header></Header> 
+            <Sidebar></Sidebar>
+
             {children}
           </ThemeProvider>
       </body>

@@ -2,7 +2,7 @@
 import Link from "next/link";
 
 const Nav = () => {
-  return <nav className="hidden md:flex">
+  return <nav className="hidden lg:flex">
     <ul className='flex space-x-10'>
       <li>
         <Link href="/home/#portfolio" className="hover:text-muted-foreground">Projects</Link>
