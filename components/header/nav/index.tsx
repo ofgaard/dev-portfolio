@@ -8,10 +8,13 @@ const Nav = () => {
         <Link href="/home/#portfolio" className="hover:text-muted-foreground">Projects</Link>
       </li>
       <li>
-        <Link href="/#press" className="hover:text-muted-foreground">Press & Communication</Link>
+        <Link href="/home/#bio" className="hover:text-muted-foreground">Profile</Link>
       </li>
       <li>
-        <Link href="/profile" className="hover:text-muted-foreground">Profile</Link>
+        <Link href="/home/#contact" className="hover:text-muted-foreground">Contact</Link>
+      </li>
+      <li>
+        <Link href="/home/#stack" className="hover:text-muted-foreground">Stack</Link>
       </li>
     </ul>
   </nav>;

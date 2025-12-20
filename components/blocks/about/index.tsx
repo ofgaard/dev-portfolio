@@ -1,7 +1,7 @@
 export default async function About() {
 
     return (
-        <section id="about" className="flex flex-col px-4 py-8 gap-6 items-center w-full">
+        <section id="bio" className="flex flex-col px-4 py-8 gap-6 items-center w-full">
             <h2 className="text-3xl font-bold text-foreground mb-8">User-Centric Development</h2>
             <div className="max-w-4xl  text-center leading-relaxed">
           <p>As a journalist turned developer, I draw on a <span className="text-yellow-600 font-bold">strong background in communication and content creation </span> to build user-friendly, no-nonsense web applications with performance and functionality at the core. <br /> <br />

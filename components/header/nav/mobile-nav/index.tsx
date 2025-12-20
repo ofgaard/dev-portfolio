@@ -19,7 +19,6 @@ const MobileNav = () => {
 
   return (
     <Sheet open={open} onOpenChange={setOpen}>
-      <div className="lg:hidden">
       <SheetTrigger asChild>
         <button aria-label="Open menu">
           <MenuIcon size={30} />
@@ -37,13 +36,18 @@ const MobileNav = () => {
               </Link>
             </li>
             <li>
-              <Link href="/#" className="hover:text-muted-foreground" onClick={() => setOpen(false)}>
-                My Story
+              <Link href="/home/#bio" className="hover:text-muted-foreground" onClick={() => setOpen(false)}>
+                Profile
               </Link>
             </li>
             <li>
-              <Link href="/#" className="hover:text-muted-foreground" onClick={() => setOpen(false)}>
+              <Link href="/home/#contact" className="hover:text-muted-foreground" onClick={() => setOpen(false)}>
                 Contact
+              </Link>
+            </li>
+            <li>
+              <Link href="/home/#stack" className="hover:text-muted-foreground" onClick={() => setOpen(false)}>
+                Stack
               </Link>
             </li>
           </ul>
@@ -58,7 +62,7 @@ const MobileNav = () => {
             
         </nav>
       </SheetContent>
-      </div>
+
     </Sheet>
   );
 };
