@@ -36,7 +36,6 @@ export default function RootLayout({
             <AnimatedBackground />
            <Header></Header> 
             <Sidebar></Sidebar>
-
             {children}
           </ThemeProvider>
       </body>

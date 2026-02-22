@@ -2,6 +2,7 @@ import { Card, CardAction, CardContent, CardDescription, CardFooter, CardHeader,
 import { Button } from "@/components/ui/button";
 import Image from "next/image"
 import getPortfolioPosts from "@/lib/stories/get-portfolio-posts"
+import Link from "next/link";
 
 
 
@@ -27,8 +28,8 @@ export default async function Portfolio() {
         <CardDescription>Hi</CardDescription>
       </CardHeader>
       <CardFooter className='gap-3 max-sm:flex-col max-sm:items-stretch'>
-        <Button>Explore</Button>
-        <Button variant={'outline'}>Demo</Button>
+        <Link href={`/projects/${post.id}`}><Button>Explore</Button></Link>
+        <Link href={`${post.acf.live_url}`}><Button variant={'outline'}>Demo</Button></Link>
       </CardFooter>
     </Card>
 
